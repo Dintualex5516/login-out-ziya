@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1006296444196",
+    "project_id": "login-out-d8f40",
+    "storage_bucket": "login-out-d8f40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1006296444196:android:b77f33b321ac4b98f597b1",
+        "android_client_info": {
+          "package_name": "com.example.login_outapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYAXng4JMWVArhZisvnulCv2n-t_v1qI4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
